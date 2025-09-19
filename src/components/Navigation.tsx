@@ -14,10 +14,9 @@ const Navigation = () => {
   };
 
   const menuItems = [
-    { label: "About Us", id: "about" },
+    { label: "À propos de nous", id: "about" },
     { label: "Services", id: "services" },
     { label: "Produits", id: "products" },
-    { label: "Nos Projets", id: "projects" },
     { label: "Contact", id: "contact" },
   ];
 
@@ -27,10 +26,10 @@ const Navigation = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <img 
-              src="/lovable-uploads/b109d47f-1ffa-432f-a09c-a106cb0b0292.png" 
+            <img
+              src="/lovable-uploads/b109d47f-1ffa-432f-a09c-a106cb0b0292.png"
               alt="RaphaWell"
-              className="h-8 w-auto"
+              className="h-20 sm:h-24 w-auto"
             />
           </div>
 
