@@ -49,19 +49,19 @@ const ContactSection = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "contact@raphaewell.com",
-      link: "mailto:contact@raphaewell.com"
+      value: "info@raphawell.mg",
+      link: "mailto:info@raphawell.mg"
     },
     {
       icon: Phone,
       title: "Téléphone",
-      value: "+33 1 23 45 67 89",
+      value: "+261 34 62 736 15",
       link: "tel:+33123456789"
     },
     {
       icon: MapPin,
       title: "Adresse",
-      value: "123 Avenue de l'Innovation, 75001 Paris, France",
+      value: " Fianarantsoa 301, Madagascar",
       link: "#"
     }
   ];
@@ -221,7 +221,7 @@ const ContactSection = () => {
                   className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
                 >
                   <Phone className="mr-2 h-4 w-4" />
-                  +33 1 23 45 67 89
+                  +261 34 62 736 15
                 </Button>
               </CardContent>
             </Card>

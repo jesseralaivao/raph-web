@@ -44,15 +44,15 @@ const Footer = () => {
               <div className="space-y-2">
                 <div className="flex items-center text-background/80">
                   <Mail className="h-4 w-4 mr-3" />
-                  <span>contact@raphaewell.com</span>
+                  <span>info@raphawell.mg</span>
                 </div>
                 <div className="flex items-center text-background/80">
                   <Phone className="h-4 w-4 mr-3" />
-                  <span>+33 1 23 45 67 89</span>
+                  <span>+261 34 62 736 15</span>
                 </div>
                 <div className="flex items-start text-background/80">
                   <MapPin className="h-4 w-4 mr-3 mt-1" />
-                  <span>123 Avenue de l'Innovation, 75001 Paris, France</span>
+                  <span> Fianarantsoa 301, Madagascar</span>
                 </div>
               </div>
             </div>
