@@ -27,10 +27,10 @@ const AboutSection = () => {
           {/* Section Header */}
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              About <span className="text-primary">RAPHAEWELL</span>
+              À propos de <span className="text-primary">RAPHAWELL</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Depuis notre création, RAPHAEWELL s'est imposé comme un partenaire de confiance 
+              Depuis notre création, RAPHAWELL s'est imposé comme un partenaire de confiance 
               dans le domaine de la technologie et du conseil. Nous combinons expertise technique 
               et vision stratégique pour accompagner nos clients dans leur transformation digitale.
             </p>
@@ -46,7 +46,7 @@ const AboutSection = () => {
                       Notre Histoire
                     </h3>
                     <p className="text-muted-foreground mb-4">
-                      RAPHAEWELL est née de la vision de créer un pont entre l'innovation 
+                      RAPHAWELL est née de la vision de créer un pont entre l'innovation 
                       technologique et les besoins réels des entreprises. Notre approche 
                       personnalisée nous permet de comprendre les enjeux spécifiques de 
                       chaque client et de proposer des solutions adaptées.

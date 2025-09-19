@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import teamImage from "@/assets/team.png"
 
 const HeroSection = () => {
   const scrollToSection = (sectionId: string) => {
@@ -10,17 +11,17 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="min-h-screen bg-gradient-hero flex items-center justify-center pt-16">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="max-w-4xl mx-auto">
-          {/* Logo */}
-          <div className="mb-8 animate-fade-in">
-            <img 
-              src="/lovable-uploads/b109d47f-1ffa-432f-a09c-a106cb0b0292.png" 
-              alt="RaphaWell"
-              className="h-24 sm:h-32 w-auto mx-auto"
-            />
-          </div>
+    <section 
+    className="min-h-screen bg-hero-section flex items-center justify-center pt-16"
+ style={{
+        backgroundImage: `linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url(${teamImage})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat"
+      }}
+>
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col justify-center min-h-[70vh]">
+        <div className="max-w-3xl mx-auto">
 
           {/* Tagline */}
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-primary-foreground mb-6 animate-fade-in">
@@ -31,7 +32,7 @@ const HeroSection = () => {
 
           {/* Subtitle */}
           <p className="text-xl sm:text-2xl text-primary-foreground/90 mb-8 max-w-2xl mx-auto animate-fade-in">
-            RAPHAEWELL accompagne votre transformation digitale avec expertise et innovation
+            RAPHAWELL accompagne votre transformation digitale avec expertise et innovation
           </p>
 
           {/* CTA Button */}

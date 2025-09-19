@@ -10,10 +10,9 @@ const Footer = () => {
   ];
 
   const quickLinks = [
-    { label: "About Us", href: "#about" },
+    { label: "À propos de nous", href: "#about" },
     { label: "Services", href: "#services" },
     { label: "Produits", href: "#products" },
-    { label: "Nos Projets", href: "#projects" },
     { label: "Contact", href: "#contact" }
   ];
 
