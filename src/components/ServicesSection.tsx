@@ -96,14 +96,19 @@ const ServicesSection = () => {
                 <h3 className="text-2xl font-bold text-foreground mb-8 text-center">
                   Technologies Maîtrisées
                 </h3>
-                <div className="grid grid-cols-2 md:grid-cols-3 gap-8 text-center">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                  {/* Frontend */}
                   <div className="space-y-2">
                     <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
                       <Code className="h-8 w-8 text-primary" />
                     </div>
                     <h4 className="font-semibold text-foreground">Frontend</h4>
-                    <p className="text-sm text-muted-foreground">ReactJS, Angular, Vue.js</p>
+                    <p className="text-sm text-muted-foreground">
+                      ReactJS, Angular, Vue.js
+                    </p>
                   </div>
+
+                  {/* Backend */}
                   <div className="space-y-2">
                     <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
                       <Database className="h-8 w-8 text-primary" />
@@ -111,12 +116,27 @@ const ServicesSection = () => {
                     <h4 className="font-semibold text-foreground">Backend</h4>
                     <p className="text-sm text-muted-foreground">C# (.NET), Symfony</p>
                   </div>
-                  <div className="space-y-2 md:col-span-1 col-span-2">
+
+                  {/* Architecture */}
+                  <div className="space-y-2">
                     <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
                       <Layers className="h-8 w-8 text-primary" />
                     </div>
                     <h4 className="font-semibold text-foreground">Architecture</h4>
-                    <p className="text-sm text-muted-foreground">Microservices, Cloud, API</p>
+                    <p className="text-sm text-muted-foreground">
+                      Microservices, Cloud, API
+                    </p>
+                  </div>
+
+                  {/* Mobile */}
+                  <div className="space-y-2">
+                    <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
+                      <Smartphone className="h-8 w-8 text-primary" />
+                    </div>
+                    <h4 className="font-semibold text-foreground">Mobile</h4>
+                    <p className="text-sm text-muted-foreground">
+                      iOS & Android, React Native, Flutter
+                    </p>
                   </div>
                 </div>
               </CardContent>

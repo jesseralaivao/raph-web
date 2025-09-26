@@ -16,7 +16,6 @@ const Navigation = () => {
   const menuItems = [
     { label: "À propos de nous", id: "about" },
     { label: "Services", id: "services" },
-    { label: "Produits", id: "products" },
     { label: "Contact", id: "contact" },
   ];
 
